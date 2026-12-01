@@ -1,0 +1,16 @@
+# Build outputs
+*.o
+/ctl
+/detector
+
+# Captures and logs
+*.pcap
+*.log
+
+# Editor and tooling
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+compile_commands.json
